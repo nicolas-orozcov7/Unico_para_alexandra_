@@ -619,6 +619,73 @@
        display: grid;
      }
 
+     /* BOTÓN Y ESPACIO ESPECIAL DE AÑO NUEVO */
+     .boton-espacio-anio {
+       display: block;
+       width: 100%;
+       margin-top: 12px;
+       padding: 16px 13px;
+       border: 1px solid rgba(255,255,255,0.34);
+       border-radius: 18px;
+       background: rgba(255,255,255,0.12);
+       color: white;
+       font-size: 1rem;
+       font-weight: 600;
+       cursor: pointer;
+       backdrop-filter: blur(10px);
+       transition: transform 0.25s ease, background 0.25s ease, box-shadow 0.25s ease;
+     }
+
+     .boton-espacio-anio:hover,
+     .boton-espacio-anio.activo {
+       transform: translateY(-2px);
+       background: rgba(255,255,255,0.24);
+       box-shadow: 0 10px 24px rgba(0,0,0,0.24);
+     }
+
+     .espacio-anio-nuevo {
+       display: none;
+       width: min(92vw, 760px);
+       margin: 14px 0 0 50%;
+       padding: 24px;
+       transform: translateX(-50%);
+       border: 1px solid rgba(255,255,255,0.28);
+       border-radius: 22px;
+       background: rgba(255,255,255,0.13);
+       box-shadow: 0 16px 38px rgba(0,0,0,0.25);
+       text-align: left;
+       backdrop-filter: blur(12px);
+     }
+
+     .espacio-anio-nuevo.visible {
+       display: block;
+       animation: aparecer 0.35s ease;
+     }
+
+     .espacio-anio-nuevo h3 {
+       margin-bottom: 16px;
+       color: #fff6ff;
+       text-align: center;
+       font-size: 1.45rem;
+     }
+
+     .carta-anio-nuevo {
+       color: #f8eaff;
+       font-size: 1rem;
+       line-height: 1.8;
+       white-space: normal;
+     }
+
+     .carta-anio-nuevo .firma-anio {
+       margin-top: 18px;
+       text-align: right;
+       font-style: italic;
+     }
+
+     .espacio-anio-nuevo .reproductor {
+       margin: 22px auto 0;
+     }
+
      .boton-subcarta {
        padding: 14px 12px;
        border: 1px solid rgba(255,255,255,0.30);
@@ -951,6 +1018,87 @@
            >
               02/09/2026
            </button>
+         </div>
+
+         <button
+           class="boton-espacio-anio"
+           id="botonEspacioAnio"
+           type="button"
+           aria-expanded="false"
+           aria-controls="espacioAnioNuevo"
+           onclick="toggleEspacioAnioNuevo()"
+         >
+         ¿Algo nuevo? 
+         </button>
+
+         <div class="espacio-anio-nuevo" id="espacioAnioNuevo" aria-hidden="true">
+           <h3> Una carta para comenzar </h3>
+           <div class="carta-anio-nuevo">
+             <p>Alexandra,</p>
+             <br>
+             <p>Quise dejarte estas palabras para ti, se que son dias diferentes de lo que soliamos tener, dias consecutivos hablando pero esta vez fue diferente...,
+              como hace un año, igual distanciados, peleados, confundidos, tristes, y de cierta forma ermitaña...
+             </p>
+             <br>
+             <p>Gracias por los momentos que compartimos en este año, prometí dejarte algo, pero la verdad, no tengo muchos animos de salir esta vez, creo tu giual, no puedo justificarme
+              se que fui el causante de esta distancia, de la forma de ser, esperabas algo diferente en mí, y yo tambien la verdad, hay muchas cosas que me trendre que guardar y otras que tendre que entender por mi cuenta
+              y bueno no puedo reclarmarte nada..., solo te traje demasiada inestabilidad emocional este año, habia una carta que queria entregarte este 31, bueno varias cosas, tal vez solo sean para mi esta vez, no se que tenga planeado el destino esta vez,
+              pero no tenia animos de sali, tal vez solo la escribí para mí..., la verdad, sigo pensado demasiado en ese mensaje que me deja muchas dudas y me da vueltas la cabeza, nose que pensar en este momento..., solo se que debo darte espacio, tal vez es momento
+              de ponerme nuevamente un chaleco antibalas, o tal vez deba recibir esas balas sin una protección, tal vez..., es mi castigo...
+             </p>
+             <br>
+             <p>No escribo esto para pedirte nada, sino para agradecerte de este año tan maravilloso que pase a tu lado, puede que solo hayan sido 5 meses en algo comprometido, hubo errores, aciertos,
+              diversión, momentos unicos que solo existiran entre TU y YO..., esos 3 meses de distancia, fueron de aprendizaje, al menos yo me llevo una gran lección, una que me servira para ser mejor persona,
+              esperaba mostrarte más pero, creo nuevamente pasará, no sé, estoy dando por hecho algo que no quiero confirmar, pero que se siente, quisiera no pensar así... 
+             </p>
+             <br>
+             <p>
+              Me alegro mucho volver a hablar contigo, volver a sentir una compañia con esa misma persona y seguir teniendo esa conexion que quedo pausada, creo hoy se vuelve a pausar, tal vez la vida trae algo nuevo
+              o algo diferente, o una actualización, no lo sé, sinceramente no depende mucho de mí, es algo que...
+             </p>
+             <br>
+             <p>
+              Fueron momentos increibles, nuevos momentos, cosas muy diferentes a lo que teniamos antes, logramos dar un gran paso a ese camino inconcluso, nuevos retos, nuevos objetivos, dias de alegría, trizteza,
+              dias de pasión, dias de ansiedad, dias de confusión, dias de aceptación, dias de confesión, dias de amor, dias de desamor, dias de discuciones, dias de soledad, dias de E y A...
+             </p>
+             <br>
+             <p>
+              Tal vez..., no es mucho lo que pueda decirte hoy, estoy algo agotado, me siento mal, pero se que tu estas un poco mejor, espero y estes estudiando, los examenes son pronto, se que lograras tus objetivos este año,
+              y que podras con todo..., aunque ya no sea a mi lado, aveces encuentro el significado a ese mensaje tuyo, aveces no, lo que si se..., es que tomaras una desición importante para tu bienestar, y me alegro que sea así...,
+              se que no me corresponde decirlo ni hacerlo, pero estare orgulloso de lo que decidas, TU FELICIDAD SERA MI FELICIDAD, si estas bien yo lo estaré, me importas mucho y te sigo queriendo de una manera increible, aunque ya no 
+              sientas tanto eso tu por mí, siempre ocuparas un lugar en mí, te llevas una gran parte de mi corazón, solo me queda decir, CUIDALO, te llevas todo de mí...
+             </p>
+             <br>
+             <p>
+              Nose si sigas leyendo esto, o si te acuerdes de este espacio, pero creeme, siempre tendras esto para tí, este espacio es tuyo...
+             </p>
+             <br>
+             <p>
+              Te quiero mucho, cuidate...
+              </p>
+              <br>
+              <p>
+              Con amor:
+              </p>
+              <br>
+              <p>
+              -Eduardo...
+              </p>
+             <p>
+
+             </p>
+             <p class="firma-anio">Feliz Año Nuevo.</p>
+           </div>
+
+           <div class="reproductor" data-audio="audio/naufrago-siddhartha.mp3">
+             <div class="reproductor-titulo">¿Que hay aqui?</div>
+             <button class="boton-musica" type="button">▶ Reproducir</button>
+             <input class="barra-musica" type="range" min="0" max="100" value="0" step="0.1" aria-label="Progreso de Náufrago de Siddhartha">
+             <div class="tiempo-musica">
+               <span class="tiempo-actual">00:00</span>
+               <span class="duracion">00:00</span>
+             </div>
+           </div>
          </div>
        </div>
      </nav>
@@ -1944,7 +2092,7 @@
 
                <div class="reproductor" data-audio="audio/me-pregunto.mp3">
                  <div class="reproductor-titulo">
-                   Me Pregunto — Belanova
+                   ¿Que hay aqui?
                  </div>
 
                  <button class="boton-musica" type="button">
@@ -2022,13 +2170,12 @@
 
 
                 
-                   
-
+            
                </p>
 
                <div class="reproductor" data-audio="audio/polaroid.mp3">
                  <div class="reproductor-titulo">
-                   Polaroid — Belanova
+                   ¿Que hay aqui?
                  </div>
 
                  <button class="boton-musica" type="button">
@@ -2243,6 +2390,15 @@
        const submenu = document.getElementById("submenuCartas");
        const abierto = submenu.classList.toggle("visible");
        boton.classList.toggle("activo", abierto);
+     }
+
+     function toggleEspacioAnioNuevo() {
+       const espacio = document.getElementById("espacioAnioNuevo");
+       const boton = document.getElementById("botonEspacioAnio");
+       const abierto = espacio.classList.toggle("visible");
+       boton.classList.toggle("activo", abierto);
+       boton.setAttribute("aria-expanded", String(abierto));
+       espacio.setAttribute("aria-hidden", String(!abierto));
      }
 
      function abrirCarta(idCarta) {
